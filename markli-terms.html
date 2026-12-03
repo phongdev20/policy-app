@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Điều khoản & Chính sách — Markli</title>
+  <meta name="description" content="Điều khoản sử dụng và Chính sách bảo mật của ứng dụng Markli — lưu và sắp xếp liên kết theo danh mục." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Markli" />
+  <meta property="og:title" content="Điều khoản & Chính sách — Markli" />
+  <meta property="og:description" content="Điều khoản sử dụng và Chính sách bảo mật của ứng dụng Markli." />
+  <meta name="theme-color" content="#F7F6FE" />
+  <style>
+    :root {
+      --accent:      #2B4BD6;
+      --accent-soft: #E3E7FF;
+      --accent-bdr:  #B9C3FA;
+      --bg:          #F7F6FE;
+      --surface:     #FFFFFF;
+      --surface-alt: #F2F1FC;
+      --text:        #1B1C4A;
+      --text-soft:   #4A4C78;
+      --muted:       #5E6088;
+      --faint:       #7E81A8;
+      --border:      #DDDCF3;
+      --divider:     #E7E6F6;
+      --error:       #D93025;
+      --error-bg:    #FCE8E6;
+      --shadow:      rgba(43, 75, 214, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #1B2E91 0%, var(--accent) 55%, #5E1E87 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -50px;
+      width: 240px; height: 240px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+    }
+    header::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -30px;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.05);
+    }
+    .logo {
+      width: 72px; height: 72px;
+      margin: 0 auto 14px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.28);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 30px; font-weight: 800; letter-spacing: 0.5px;
+      position: relative; z-index: 1;
+    }
+    header h1 {
+      font-size: 27px; font-weight: 800; letter-spacing: -0.4px;
+      margin-bottom: 6px; position: relative; z-index: 1;
+    }
+    .tagline {
+      font-size: 13.5px; opacity: 0.86; font-weight: 400;
+      max-width: 560px; margin: 0 auto; position: relative; z-index: 1;
+    }
+    .updated {
+      display: inline-block;
+      margin-top: 18px; padding: 6px 16px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.24);
+      border-radius: 100px;
+      font-size: 11.5px; font-weight: 600; letter-spacing: 0.3px;
+      position: relative; z-index: 1;
+    }
+
+    /* ── Nav ── */
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 20;
+      box-shadow: 0 2px 14px var(--shadow);
+    }
+    nav .nav-inner {
+      max-width: 780px; margin: 0 auto;
+      display: flex; gap: 4px; overflow-x: auto;
+      padding: 8px 16px;
+      scrollbar-width: none;
+    }
+    nav .nav-inner::-webkit-scrollbar { display: none; }
+    nav a {
+      flex: 0 0 auto;
+      padding: 8px 13px;
+      border-radius: 100px;
+      font-size: 13px; font-weight: 600;
+      color: var(--muted); text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    nav a:hover { background: var(--accent-soft); color: var(--accent); }
+
+    /* ── Layout ── */
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 18px 72px; }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 34px;
+      box-shadow: 0 4px 18px var(--shadow);
+    }
+    .toc h2 {
+      font-size: 12px; font-weight: 800; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--faint);
+      margin-bottom: 12px;
+    }
+    .toc ol { margin: 0; padding-left: 20px; }
+    .toc li { margin-bottom: 5px; font-size: 14px; }
+    .toc a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .toc a:hover { text-decoration: underline; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 18px var(--shadow);
+    }
+
+    .section h2 {
+      font-size: 19px; font-weight: 800; letter-spacing: -0.2px;
+      color: var(--text);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      border-bottom: 2px solid var(--accent-soft);
+      display: flex; align-items: center; gap: 10px;
+    }
+    .section h2 .num {
+      background: var(--accent); color: #fff;
+      width: 26px; height: 26px; border-radius: 8px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 800; flex: 0 0 auto;
+    }
+    .section h3 {
+      font-size: 15.5px; font-weight: 700;
+      margin: 20px 0 8px; color: var(--text);
+    }
+    .section p { font-size: 14.5px; color: var(--text-soft); margin-bottom: 12px; }
+    .section ul, .section ol { margin: 0 0 14px 22px; }
+    .section li { font-size: 14.5px; color: var(--text-soft); margin-bottom: 7px; }
+    .section li strong { color: var(--text); }
+    .section a { color: var(--accent); font-weight: 600; }
+
+    .note {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+    .note p { margin: 0; font-size: 14px; color: var(--text); }
+    .note.warn { background: var(--error-bg); border-left-color: var(--error); }
+    .note.warn p { color: #8C1D18; }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent); background: var(--accent-soft);
+      border: 1px solid var(--accent-bdr);
+      border-radius: 100px; padding: 3px 10px;
+      margin-bottom: 12px;
+    }
+
+    table {
+      width: 100%; border-collapse: collapse; margin: 8px 0 16px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left; padding: 11px 12px;
+      border-bottom: 1px solid var(--divider);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      font-weight: 700; font-size: 13px; color: var(--text);
+      text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    td { color: var(--text-soft); }
+    td strong { color: var(--text); }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+    .divider { height: 1px; background: var(--divider); margin: 20px 0; }
+
+    .toc-part {
+      margin-top: 22px; padding-top: 16px;
+      border-top: 1px dashed var(--border);
+    }
+    .toc-part .p {
+      font-size: 12px; font-weight: 800; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--faint); margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 34px 20px 46px;
+      border-top: 1px solid var(--border);
+      margin-top: 26px;
+    }
+    .footer-brand {
+      font-weight: 800; letter-spacing: 3px; font-size: 15px;
+      color: var(--accent); margin-bottom: 8px;
+    }
+    footer p { font-size: 12.5px; color: var(--faint); line-height: 1.8; }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 560px) {
+      header { padding: 38px 18px 32px; }
+      header h1 { font-size: 22px; }
+      .wrap { padding: 20px 14px 56px; }
+      .card { padding: 20px 17px 22px; border-radius: 14px; }
+      .toc { padding: 17px 16px; }
+      .section h2 { font-size: 17px; }
+      .section p, .section li { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo" aria-hidden="true">M</div>
+    <h1>Điều khoản sử dụng &amp; Chính sách bảo mật</h1>
+    <p class="tagline">Markli — ứng dụng lưu và sắp xếp liên kết theo danh mục của riêng bạn.</p>
+    <span class="updated">Cập nhật lần cuối: 02/12/2026 · Phiên bản 1.0</span>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#toc">Mục lục</a>
+      <a href="#terms">Điều khoản</a>
+      <a href="#privacy">Chính sách bảo mật</a>
+      <a href="#contact">Liên hệ</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <div class="toc" id="toc">
+      <h2>Mục lục</h2>
+
+      <div class="toc-part">
+        <div class="p">Phần I — Điều khoản sử dụng</div>
+        <ol>
+          <li><a href="#terms">Giới thiệu và phạm vi áp dụng</a></li>
+          <li><a href="#t2">Điều khoản sử dụng ứng dụng</a></li>
+          <li><a href="#t3">Tài khoản và đăng nhập</a></li>
+          <li><a href="#t4">Nội dung người dùng và quyền sở hữu</a></li>
+          <li><a href="#t6">Nội dung bên thứ ba và liên kết ngoài</a></li>
+          <li><a href="#t7">Miễn trừ và giới hạn trách nhiệm</a></li>
+          <li><a href="#t9">Thay đổi và chấm dứt</a></li>
+          <li><a href="#t10">Luật áp dụng và giải quyết tranh chấp</a></li>
+        </ol>
+      </div>
+
+      <div class="toc-part">
+        <div class="p">Phần II — Chính sách bảo mật</div>
+        <ol start="9">
+          <li><a href="#privacy">Dữ liệu chúng tôi thu thập</a></li>
+          <li><a href="#p2">Mục đích sử dụng dữ liệu</a></li>
+          <li><a href="#p3">Cơ sở pháp lý xử lý dữ liệu</a></li>
+          <li><a href="#p4">Chia sẻ dữ liệu</a></li>
+          <li><a href="#p5">Lưu trữ và bảo mật dữ liệu</a></li>
+          <li><a href="#p6">Cookie và công nghệ theo dõi</a></li>
+          <li><a href="#p7">Quyền của người dùng</a></li>
+          <li><a href="#children">Trẻ em</a></li>
+          <li><a href="#p9">Thay đổi chính sách</a></li>
+          <li><a href="#contact">Liên hệ và khiếu nại</a></li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- ══════════ PHẦN I ══════════ -->
+    <div class="card section" id="terms">
+      <span class="badge">Phần I</span>
+      <h2><span class="num">1</span> Giới thiệu và phạm vi áp dụng</h2>
+      <p>
+        <strong>Markli</strong> (sau đây gọi là "Ứng dụng") là ứng dụng di động chạy trên
+        iOS và Android, cho phép người dùng lưu, ghi chú, phân loại và tra cứu các liên kết
+        (URL) theo danh mục cá nhân.
+      </p>
+      <p>
+        Bản Điều khoản sử dụng và Chính sách bảo mật này (gọi chung là "Tài liệu") là thỏa thuận
+        pháp lý giữa bạn ("Người dùng", "Bạn") và bên sở hữu và vận hành Ứng dụng ("Chúng tôi",
+        "Markli"). Bằng việc tải ứng dụng, tạo tài khoản hoặc sử dụng bất kỳ chức năng nào,
+        bạn xác nhận đã đọc, hiểu và đồng ý với Tài liệu này.
+      </p>
+      <p>
+        Nếu bạn không đồng ý với bất kỳ điều khoản nào, vui lòng không sử dụng Ứng dụng.
+        Nếu bạn sử dụng Ứng dụng thay cho một bên tổ chức, bạn xác nhận có quyền ủy quyền
+        và ràng buộc tổ chức đó bởi Tài liệu này.
+      </p>
+      <div class="note">
+        <p><strong>Lưu ý:</strong> Tài liệu này áp dụng cho Ứng dụng Markli và các tính năng
+        của nó. Việc sử dụng các trang web, dịch vụ hoặc ứng dụng bên thứ ba mà bạn truy cập
+        qua Markli chịu sự điều chỉnh của chính sách của bên đó, không phải của Markli.</p>
+      </div>
+    </div>
+
+    <div class="card section" id="t2">
+      <h2><span class="num">2</span> Điều khoản sử dụng ứng dụng</h2>
+      <p>Chúng tôi cung cấp Ứng dụng để bạn lưu trữ và quản lý liên kết cá nhân. Khi sử dụng, bạn đồng ý:</p>
+      <ol>
+        <li>Sử dụng Ứng dụng cho mục đích cá nhân, hợp pháp và không vi phạm pháp luật.</li>
+        <li>Chỉ lưu những liên kết mà bạn có quyền truy cập và chia sẻ; không lưu nội dung vi phạm bản quyền, pháp luật hoặc quyền riêng tư của người khác.</li>
+        <li>Không sao chép, phân phối, phân tích ngược hoặc tạo công cụ tương đương dựa trên Ứng dụng, trừ khi được Chúng tôi cho phép bằng văn bản.</li>
+        <li>Không can thiệp vào hệ thống, không tấn công hoặc làm giảm khả năng phục vụ của Ứng dụng.</li>
+        <li>Không sử dụng công cụ tự động để thu thập dữ liệu từ Ứng dụng nếu không có sự đồng ý bằng văn bản của Chúng tôi.</li>
+        <li>Không xuất bán, cho thuê hoặc chuyển nhượng tài khoản của bạn cho bên thứ ba.</li>
+        <li>Không sử dụng Ứng dụng để phát tán nội dung độc hại, spam, lừa đảo, quấy rối hoặc thu thập dữ liệu hành vi người dùng để phục vụ quảng cáo nhắm đích mà không có sự đồng ý.</li>
+      </ol>
+      <p>
+        Chúng tôi có thể áp dụng các giới hạn kỹ thuật cần thiết nhằm bảo vệ tính ổn định và
+        an toàn của dịch vụ.
+      </p>
+    </div>
+
+    <div class="card section" id="t3">
+      <h2><span class="num">3</span> Tài khoản và đăng nhập</h2>
+      <p>
+        Ứng dụng hỗ trợ đăng nhập bằng tài khoản <strong>Google</strong> và <strong>Apple</strong>
+        (Sign in with Apple). Bạn có thể đăng nhập bằng một trong hai phương thức này.
+      </p>
+      <h3>3.1. Điều khoản với tài khoản</h3>
+      <ul>
+        <li>Bạn chịu trách nhiệm giữ bí mật cho mọi hoạt động diễn ra với tài khoản của mình và thông báo cho Chúng tôi ngay khi phát hiện hành vi trái phép.</li>
+        <li>Thông tin hồ sơ của bạn (tên hiển thị, email, ảnh đại diện) được lấy từ nhà cung cấp định danh mà bạn chọn đăng nhập. Chúng tôi không chỉnh sửa thông tin này.</li>
+        <li>Bạn chỉ được tạo một tài khoản cho mỗi định danh và không được dùng tài khoản cho mục đích bất hợp pháp.</li>
+        <li>Bạn có thể đăng xuất khỏi thiết bị hiện tại bất cứ lúc nào trong mục <em>Hồ sơ</em>. Việc đăng xuất khỏi mọi thiết bị có thể được thực hiện qua hỗ trợ kỹ thuật.</li>
+      </ul>
+      <h3>3.2. Thu hồi tài khoản</h3>
+      <p>
+        Chúng tôi có quyền đình chỉ hoặc chấm dứt tài khoản của bạn nếu bạn vi phạm Tài liệu này,
+        vi phạm pháp luật, hoặc tạo rủi ro bảo mật cho hệ thống. Khi đó, bạn có thể bị tước quyền
+        truy cập vào thư viện liên kết đã lưu.
+      </p>
+    </div>
+
+    <div class="card section" id="t4">
+      <h2><span class="num">4</span> Nội dung người dùng và quyền sở hữu</h2>
+      <p>
+        Bạn giữ toàn bộ quyền sở hữu đối với các liên kết, tiêu đề, mô tả và danh mục mà bạn
+        tạo trong Ứng dụng ("Nội dung của bạn"). Nội dung này là dữ liệu cá nhân của bạn và
+        được xử lý theo <a href="#privacy">Chính sách bảo mật</a>.
+      </p>
+      <ul>
+        <li>Bạn cấp cho Chúng tôi một quyền hạn chế, không độc quyền, có thể thu hồi, miễn phí và
+            có thể chuyển nhượng để lưu trữ, sao lưu, xử lý và hiển thị Nội dung của bạn,
+            nhằm mục đích cung cấp và cải thiện Ứng dụng.</li>
+        <li>Quyền cấp trên kết thúc khi bạn xóa nội dung hoặc đóng tài khoản, trừ phần dữ liệu
+            buộc phải lưu theo pháp luật.</li>
+        <li>Quyền sở hữu trí tuệ của Ứng dụng, thiết kế, biểu trưng và nội dung
+            giao diện thuộc về Chúng tôi hoặc nhà cung cấp bên thứ ba có liên quan.</li>
+      </ul>
+    </div>
+
+    <div class="card section" id="t6">
+      <h2><span class="num">5</span> Nội dung bên thứ ba và liên kết ngoài</h2>
+      <p>
+        Ứng dụng hiển thị liên kết trỏ đến nội dung do bên thứ ba cung cấp. Chúng tôi
+        <strong>không kiểm duyệt, chịu trách nhiệm hoặc chứng thực</strong> nội dung, tính chính
+        xác hay tính hợp pháp của bất kỳ trang đích nào.
+      </p>
+      <ul>
+        <li>Liên kết được mở trong trình duyệt hệ thống; thao tác điều hướng, cookie và dữ liệu trên trang đích do chính trang đó kiểm soát.</li>
+        <li>Nếu một liên kết không còn hoạt động hoặc dẫn tới nội dung không phù hợp, bạn có thể xóa liên kết đó khỏi thư viện của mình.</li>
+        <li>Nếu bạn gặp nội dung vi phạm, hãy liên hệ với chúng tôi theo mục <a href="#contact">Liên hệ</a>.</li>
+      </ul>
+    </div>
+
+    <div class="card section" id="t7">
+      <h2><span class="num">6</span> Miễn trừ và giới hạn trách nhiệm</h2>
+      <p>
+        Ứng dụng được cung cấp nguyên trạng ("as is") và "tùy theo khả năng sẵn có" ("as
+        available"). Chúng tôi không bảo đảm rằng Ứng dụng sẽ luôn khả dụng, không lỗi, không
+        gián đoạn hoặc hoàn toàn an toàn. Chúng tôi cũng không bảo đảm rằng thông tin xem trước
+        liên kết luôn chính xác, hoặc kết quả tìm kiếm và phân loại sẽ phù hợp với kỳ vọng
+        của bạn trong mọi trường hợp.
+      </p>
+      <p>
+        Trong phạm vi tối đa được pháp luật cho phép, Chúng tôi không chịu trách nhiệm đối với
+        bất kỳ thiệt hại nào phát sinh từ hoặc liên quan đến việc sử dụng Ứng dụng, bao gồm
+        nhưng không giới hạn ở mất dữ liệu, mất lợi ích, gián đoạn kinh doanh, mất uy tín,
+        hoặc thiệt hại vô hình. Chúng tôi cũng không chịu trách nhiệm đối với nội dung, quảng
+        cáo hoặc sản phẩm của bên thứ ba mà bạn gặp thông qua Ứng dụng.
+      </p>
+      <div class="note warn">
+        <p><strong>Lưu ý:</strong> Một số quy định pháp luật không cho phép loại trừ hoặc giới
+        hạn trách nhiệm đối với một số thiệt hại nhất định. Trong trường hợp đó, các giới hạn
+        nêu trên không áp dụng.</p>
+      </div>
+    </div>
+
+    <div class="card section" id="t9">
+      <h2><span class="num">7</span> Thay đổi và chấm dứt</h2>
+      <h3>7.1. Thay đổi Ứng dụng</h3>
+      <p>
+        Chúng tôi có quyền cập nhật, sửa đổi hoặc bổ sung các chức năng của Ứng dụng bất cứ lúc
+        nào. Nếu thay đổi mang tính quan trọng, Chúng tôi sẽ thông báo qua ứng dụng hoặc kênh
+        liên hệ mà bạn đã đăng ký trước đó.
+      </p>
+      <h3>7.2. Chấm dứt</h3>
+      <p>
+        Bạn có thể ngừng sử dụng Ứng dụng và xóa tài khoản bất cứ lúc nào bằng cách liên hệ
+        với Chúng tôi. Chúng tôi có quyền chấm dứt hoặc đình chỉ quyền sử dụng nếu bạn vi phạm
+        Tài liệu này.
+      </p>
+      <h3>7.3. Tính tổn thất trọng vòng</h3>
+      <p>
+        Nếu Markli ngừng cung cấp Ứng dụng, Chúng tôi sẽ cố gắng thông báo trước ít nhất 30 ngày
+        và hỗ trợ bạn xuất dữ liệu liên kết của mình.
+      </p>
+    </div>
+
+    <div class="card section" id="t10">
+      <h2><span class="num">8</span> Luật áp dụng và giải quyết tranh chấp</h2>
+      <p>
+        Tài liệu này được xây dựng và áp dụng theo pháp luật của nước Cộng hòa Nhân dân
+        Việt Nam, không xét đến quy định về xung đột luật. Tranh chấp phát sinh sẽ trước
+        hết được giải quyết bằng thương lượng/thương đàm phán giữa hai bên. Nếu không thỏa
+        thuận được, tranh chấp sẽ được đưa ra giải quyết tại Tòa án nhân dân có thẩm quyền
+        theo quy định pháp luật.
+      </p>
+    </div>
+
+    <!-- ══════════ PHẦN II ══════════ -->
+    <div class="card section" id="privacy">
+      <span class="badge">Phần II</span>
+      <h2><span class="num">9</span> Dữ liệu chúng tôi thu thập</h2>
+      <p>Chúng tôi chỉ thu thập những gì cần thiết để Ứng dụng hoạt động và để bảo vệ bạn.</p>
+
+      <h3>9.1. Dữ liệu bạn cung cấp</h3>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Dữ liệu</th><th>Nguồn</th><th>Mục đích</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Định danh tài khoản</strong><br>ID người dùng, email, tên hiển thị, ảnh đại diện</td>
+              <td>Nhà cung cấp định danh (Google / Apple)</td>
+              <td>Xác thực, hiển thị hồ sơ, quản lý tài khoản</td>
+            </tr>
+            <tr>
+              <td><strong>Nội dung thư viện</strong><br>Liên kết, tiêu đề, mô tả và danh mục bạn tự tạo</td>
+              <td>Bạn nhập trong Ứng dụng</td>
+              <td>Cung cấp tính năng lưu trữ, tìm kiếm và phân loại liên kết</td>
+            </tr>
+            <tr>
+              <td><strong>Thông tin xem trước</strong><br>Ảnh, tiêu đề, mô tả, tên trang</td>
+              <td>Trang web bạn lưu liên kết</td>
+              <td>Hiển thị thẻ xem trước trong Ứng dụng (chỉ lưu tạm trên thiết bị)</td>
+            </tr>
+            <tr>
+              <td><strong>Thông tin đăng nhập</strong><br>Thông tin xác thực phiên làm việc</td>
+              <td>Ứng dụng</td>
+              <td>Giúp bạn đăng nhập và không phải nhập lại mỗi lần sử dụng</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>9.2. Dữ liệu kỹ thuật tự động thu thập</h3>
+      <ul>
+        <li>Loại thiết bị và phiên bản Ứng dụng để đảm bảo tương thích và hỗ trợ kỹ thuật.</li>
+        <li>Địa chỉ IP và dấu vết yêu cầu ở phía máy chủ, phục vụ bảo mật và chống lạm dụng.</li>
+        <li>Thời điểm đăng nhập / đăng xuất và số phiên đăng nhập đang hoạt động.</li>
+      </ul>
+
+      <h3>9.3. Dữ liệu chúng tôi KHÔNG thu thập</h3>
+      <ul>
+        <li>Nội dung của các trang đích mà bạn lưu — Chúng tôi không lưu trữ nội dung trang, chỉ đọc phần thông tin mô tả để hiển thị xem trước.</li>
+        <li>Danh bạ, tin nhắn, vị trí hành trình, nhật ký cuộc gọi của thiết bị.</li>
+        <li>Nội dung quảng cáo nhắm đích hoặc hồ sơ hành vi bên thứ ba — Markli không chia sẻ và không bán dữ liệu hành vi của bạn cho nhà quảng cáo.</li>
+      </ul>
+    </div>
+
+    <div class="card section" id="p2">
+      <h2><span class="num">10</span> Mục đích sử dụng dữ liệu</h2>
+      <p>Chúng tôi sử dụng dữ liệu của bạn cho các mục đích sau:</p>
+      <ul>
+        <li>Cung cấp, vận hành và cá nhân hóa các chức năng chính của Ứng dụng (lưu, tìm kiếm, phân loại, xem trước liên kết).</li>
+        <li>Xác thực người dùng, quản lý phiên đăng nhập và bảo vệ tài khoản.</li>
+        <li>Đồng bộ dữ liệu thư viện của bạn giữa các thiết bị đã đăng nhập cùng tài khoản.</li>
+        <li>Phát hiện và ngăn chặn gian lận, lạm dụng tài khoản và các hành vi vi phạm.</li>
+        <li>Cải thiện chất lượng sản phẩm, xử lý sự cố và hỗ trợ kỹ thuật (dựa trên dữ liệu đã ẩn danh hóa khi có thể).</li>
+        <li>Tuân thủ nghĩa vụ pháp lý và nghĩa vụ bảo vệ quyền lợi hợp pháp của các bên liên quan.</li>
+      </ul>
+    </div>
+
+    <div class="card section" id="p3">
+      <h2><span class="num">11</span> Cơ sở pháp lý xử lý dữ liệu</h2>
+      <p>Chúng tôi xử lý dữ liệu của bạn dựa trên các cơ sở sau:</p>
+      <ul>
+        <li><strong>Thực hiện hợp đồng:</strong> xử lý dữ liệu cần thiết để cung cấp Ứng dụng và các tính năng bạn yêu cầu.</li>
+        <li><strong>Tuân thủ nghĩa vụ pháp lý:</strong> lưu giữ hồ sơ khi pháp luật yêu cầu.</li>
+        <li><strong>Lợi ích hợp pháp:</strong> bảo mật hệ thống, chống lạm dụng, cải thiện dịch vụ.</li>
+        <li><strong>Sự đồng ý:</strong> khi bạn chủ động đồng ý (ví dụ cho phép truy cập thông báo hoặc liên kết tài khoản).</li>
+      </ul>
+    </div>
+
+    <div class="card section" id="p4">
+      <h2><span class="num">12</span> Chia sẻ dữ liệu</h2>
+      <p>Chúng tôi <strong>không bán</strong> dữ liệu của bạn. Chúng tôi chỉ chia sẻ trong các trường hợp sau:</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Đối tác</th><th>Phạm vi chia sẻ</th><th>Mục đích</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Nhà cung cấp hạ tầng</strong><br>(Nơi lưu trữ và vận hành máy chủ)</td>
+              <td>Dữ liệu tài khoản, nội dung thư viện, nhật ký kỹ thuật</td>
+              <td>Vận hành máy chủ, lưu trữ và sao lưu dữ liệu</td>
+            </tr>
+            <tr>
+              <td><strong>Nhà cung cấp định danh</strong><br>(Google, Apple)</td>
+              <td>ID tài khoản, email, tên, ảnh đại diện</td>
+              <td>Xác thực đăng nhập và cập nhật thông tin hồ sơ</td>
+            </tr>
+            <tr>
+              <td><strong>Cơ quan chính quyền</strong></td>
+              <td>Thông tin bắt buộc theo yêu cầu pháp luật</td>
+              <td>Tuân thủ nghĩa vụ pháp lý</td>
+            </tr>
+            <tr>
+              <td><strong>Trang đích</strong><br>(khi bạn mở một liên kết)</td>
+              <td>Địa chỉ IP và trình duyệt của bạn</td>
+              <td>Do chính trang đích kiểm soát theo chính sách riêng của họ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Chúng tôi không chia sẻ Nội dung của bạn với bên thứ ba để phục vụ quảng cáo hoặc
+        huấn luyện mô hình. Nếu trong tương lai có thay đổi ở nội dung này, chúng tôi sẽ
+        thông báo trước và yêu cầu sự đồng ý phù hợp.
+      </p>
+    </div>
+
+    <div class="card section" id="p5">
+      <h2><span class="num">13</span> Lưu trữ và bảo mật dữ liệu</h2>
+      <ul>
+        <li><strong>Mã hóa khi truyền:</strong> toàn bộ giao tiếp với máy chủ đi qua HTTPS/TLS.</li>
+        <li><strong>Bảo vệ tài khoản:</strong> thông tin đăng nhập được lưu trong kho bí mật của thiết bị, không ở dạng văn bản thuần trong bộ nhớ ứng dụng.</li>
+        <li><strong>Phiên làm việc:</strong> thông tin đăng nhập có thời hạn ngắn và được tự động làm mới; khi bạn đăng xuất, phiên làm việc đó kết thúc và không thể sử dụng lại.</li>
+        <li><strong>Phân quyền truy cập:</strong> mỗi yêu cầu tới máy chủ đều được gắn với đúng chủ sở hữu dữ liệu, và chỉ chủ sở hữu mới truy cập được dữ liệu của mình.</li>
+        <li><strong>Kiểm soát truy cập nội bộ:</strong> chỉ nhân viên có nhu cầu cụ thể mới được tiếp cận dữ liệu vận hành, và mọi hành động đều được ghi nhận ký.</li>
+      </ul>
+      <p>
+        Không có hệ thống nào hoàn toàn miễn nhiễm rủi ro. Nếu xảy ra sự cố bảo mật, chúng tôi
+        sẽ điều tra, khắc phục và thông báo cho bạn và cơ quan chức năng khi có nghĩa vụ.
+      </p>
+    </div>
+
+    <div class="card section" id="p6">
+      <h2><span class="num">14</span> Cookie và công nghệ theo dõi</h2>
+      <p>
+        Ứng dụng Markli không sử dụng cookie quảng cáo, không nhúng mã theo dõi quảng cáo và
+        không xây dựng hồ sơ hành vi cho mục đích nhắm đích. Ứng dụng chỉ sử dụng cơ chế lưu
+        trữ cục bộ trên thiết bị cho thông tin đăng nhập và dữ liệu xem trước trong phiên.
+      </p>
+      <p>
+        Khi bạn mở một liên kết trong trình duyệt hệ thống, trang đích có thể đặt cookie của
+        riêng họ. Việc này nằm ngoài quyền kiểm soát của Chúng tôi và chịu sự điều chỉnh của
+        chính sách quảng lý cookie của trang đó.
+      </p>
+    </div>
+
+    <div class="card section" id="p7">
+      <h2><span class="num">15</span> Quyền của người dùng</h2>
+      <p>Theo pháp luật hiện hành, bạn có các quyền sau đối với dữ liệu của mình:</p>
+      <ul>
+        <li><strong>Quyền được biết:</strong> biết Ứng dụng xử lý dữ liệu của bạn như thế nào.</li>
+        <li><strong>Quyền truy cập và yêu cầu bản sao:</strong> yêu cầu bản sao dữ liệu thư viện của bạn.</li>
+        <li><strong>Quyền sửa:</strong> yêu cầu chỉnh sửa thông tin hồ sơ không chính xác (bạn có thể tự sửa trong mục Hồ sơ).</li>
+        <li><strong>Quyền xóa:</strong> yêu cầu xóa tài khoản và toàn bộ dữ liệu thư viện liên quan.</li>
+        <li><strong>Quyền rút lại sự đồng ý:</strong> ngừng cho phép xử lý dữ liệu dựa trên sự đồng ý.</li>
+        <li><strong>Quyền hạn chế và phản đối:</strong> yêu cầu hạn chế hoặc phản đối một số xử lý dữ liệu nhất định.</li>
+        <li><strong>Quyền khiếu nại:</strong> gửi khiếu nại về cách xử lý dữ liệu của bạn.</li>
+      </ul>
+      <p>
+        Để thực hiện các quyền trên, vui lòng liên hệ theo mục <a href="#contact">Liên hệ</a>.
+        Chúng tôi sẽ phản hồi trong thời gian hợp lý. Nếu không hài lòng, bạn có quyền khiếu
+        nại với cơ quan bảo vệ dữ liệu cá nhân có thẩm quyền.
+      </p>
+    </div>
+
+    <div class="card section" id="children">
+      <h2><span class="num">16</span> Trẻ em</h2>
+      <p>
+        Ứng dụng Markli không dành cho người dùng dưới 13 tuổi và chúng tôi không cố ý thu
+        thập dữ liệu cá nhân của trẻ em. Nếu bạn là phụ huynh/người giám hộ và nghi ngờ trẻ em
+        đã cung cấp thông tin, vui lòng liên hệ với Chúng tôi để chúng tôi xóa dữ liệu đó.
+      </p>
+      <p>
+        Chúng tôi có thể yêu cầu xác minh độ tuổi khi đăng ký và giới hạn tính năng cho người
+        dùng chưa đủ tuổi.
+      </p>
+    </div>
+
+    <div class="card section" id="p9">
+      <h2><span class="num">17</span> Thay đổi chính sách</h2>
+      <p>
+        Chúng tôi có thể cập nhật Tài liệu này để phản ánh thay đổi của Ứng dụng hoặc yêu cầu
+        pháp lý. Phiên bản hiện tại được đăng tại trang này kèm ngày cập nhật.
+      </p>
+      <p>
+        Nếu thay đổi có ảnh hưởng đáng kể, Chúng tôi sẽ thông báo trong Ứng dụng hoặc qua
+        kênh liên hệ của bạn. Việc bạn tiếp tục sử dụng Ứng dụng sau ngày cập nhật được xem
+        là bạn chấp nhận các thay đổi đó.
+      </p>
+    </div>
+
+    <div class="card section" id="contact">
+      <h2><span class="num">18</span> Liên hệ và khiếu nại</h2>
+      <p>
+        Mọi thắc mắc, yêu cầu hỗ trợ hoặc khiếu nại về Tài liệu này vui lòng liên hệ với
+        bộ phận phụ trách qua email:
+      </p>
+      <ul>
+        <li><strong>Email hỗ trợ:</strong> <a href="mailto:phongdevinfo@gmail.com">phongdevinfo@gmail.com</a></li>
+      </ul>
+      <div class="note">
+        <p>
+          Khi gửi khiếu nại về dữ liệu cá nhân, vui lòng nêu rõ loại yêu cầu (truy cập, sửa,
+          xóa, rút lại đồng ý, phản đối) để chúng tôi xử lý nhanh nhất có thể.
+        </p>
+      </div>
+    </div>
+
+    <div class="card section">
+      <h2><span class="num">✓</span> Tóm tắt</h2>
+      <ul>
+        <li>Markli lưu <strong>liên kết, tiêu đề, mô tả và danh mục</strong> bạn tự nhập — cùng <strong>hồ sơ định danh</strong> (email, tên, ảnh) khi bạn đăng nhập bằng Google hoặc Apple.</li>
+        <li>Thông tin xem trước được đọc trực tiếp từ trang đích và <strong>chỉ lưu tạm trên thiết bị</strong>, không gửi lên máy chủ.</li>
+        <li>Chúng tôi <strong>không bán dữ liệu</strong> và <strong>không dùng quảng cáo nhắm đích</strong>.</li>
+        <li>Bạn có quyền truy cập, sửa, xóa dữ liệu và rút lại sự đồng ý bất cứ lúc nào.</li>
+      </ul>
+      <div class="divider"></div>
+      <p style="margin-bottom:0; font-size:13px; color:var(--faint);">
+        Cảm ơn bạn đã sử dụng Markli. Hãy giữ thư viện của bạn được gọn gàng, và chỉ lưu những
+        nội dung bạn thực sự cần đến.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-brand">MARKLI</div>
+    <p>
+      Điều khoản sử dụng &amp; Chính sách bảo mật · Phiên bản 1.0 · Cập nhật 02/12/2026<br>
+      Lưu và sắp xếp liên kết theo danh mục — <a href="mailto:phongdevinfo@gmail.com">phongdevinfo@gmail.com</a>
+    </p>
+  </footer>
+</body>
+</html>
