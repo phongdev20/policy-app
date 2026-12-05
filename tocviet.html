@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#B91C1C">
+    <meta name="description" content="Điều khoản sử dụng và Chính sách bảo mật của app Tộc Việt - Sơ đồ Gia phả Việt Nam">
+    <title>Điều khoản & Chính sách - Tộc Việt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Bảng màu lấy từ design system của app Tộc Việt (src/styles/theme.css) */
+            --primary: #b91c1c;
+            --primary-deep: #7f1d1d;
+            --primary-dark: #991b1c;
+            --primary-soft: #dc2626;
+            --primary-bg: #fef2f2;
+            --primary-light: #fecaca;
+
+            --bg: #faf6ec;
+            --surface: #fffdf7;
+            --surface-alt: #f5efe1;
+            --cream-100: #fef3c7;
+            --cream-200: #fdf6e3;
+            --cream-300: #fde68a;
+
+            --gold: #b45309;
+            --gold-light: #fcd34d;
+            --gold-bg: #fef3c7;
+            --gold-dark: #92400e;
+            --gold-line: #e9c46a;
+
+            --border: #e9e1d3;
+            --border-strong: #d8cdb4;
+            --text: #211a13;
+            --text-secondary: #6b5f4e;
+            --text-tertiary: #44403c;
+            --text-muted: #a89a83;
+            --text-subtle: #7d7261;
+
+            --danger: #dc2626;
+            --danger-soft: #b91c1c;
+            --danger-bg: #fef2f2;
+            --danger-border: #fecaca;
+            --success: #15803d;
+            --success-bg: #f0fdf4;
+
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 20px;
+            --radius-xxl: 24px;
+            --radius-pill: 999px;
+
+            --shadow-sm: 0 1px 2px rgba(60, 40, 15, 0.06);
+            --shadow: 0 6px 20px -8px rgba(90, 55, 15, 0.18);
+            --shadow-lg: 0 14px 34px -12px rgba(90, 55, 15, 0.25);
+
+            --font: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+            --font-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+            --ease: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font);
+            font-size: 15px;
+            line-height: 1.75;
+            color: var(--text);
+            background:
+                radial-gradient(1200px 500px at 50% -120px, #fff7dd 0%, transparent 60%),
+                radial-gradient(900px 420px at 100% 0%, #fde9c8 0%, transparent 55%),
+                var(--bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-wrap: break-word;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+            border-radius: 6px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* ========== HEADER ========== */
+        .header {
+            position: relative;
+            overflow: hidden;
+            padding: calc(max(10px, env(safe-area-inset-top)) + 30px) 20px 34px;
+            text-align: center;
+            color: #fff;
+            background: linear-gradient(135deg, #7f1d1d 0%, var(--primary) 45%, #d92d20 100%);
+            box-shadow: 0 8px 24px -8px rgba(127, 29, 29, 0.55);
+            border-bottom: 1px solid rgba(252, 211, 77, 0.45);
+        }
+
+        .header::before,
+        .header::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            pointer-events: none;
+        }
+
+        .header::before {
+            width: 220px;
+            height: 220px;
+            top: -90px;
+            right: -60px;
+        }
+
+        .header::after {
+            width: 130px;
+            height: 130px;
+            bottom: -60px;
+            right: 90px;
+        }
+
+        .header__mark {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            place-items: center;
+            width: 66px;
+            height: 66px;
+            margin: 0 auto 14px;
+            border-radius: 22px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 2px solid rgba(252, 211, 77, 0.55);
+            font-family: var(--font-serif);
+            font-size: 30px;
+            line-height: 1;
+            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.35);
+        }
+
+        .header__eyebrow {
+            position: relative;
+            z-index: 1;
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+        }
+
+        .header h1 {
+            position: relative;
+            z-index: 1;
+            margin-top: 6px;
+            font-family: var(--font-serif);
+            font-size: 1.7rem;
+            font-weight: 800;
+            line-height: 1.25;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .header__desc {
+            position: relative;
+            z-index: 1;
+            margin-top: 6px;
+            font-size: 0.86rem;
+            color: rgba(255, 255, 255, 0.88);
+            max-width: 42ch;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .header__badge {
+            position: relative;
+            z-index: 1;
+            display: inline-block;
+            margin-top: 14px;
+            padding: 6px 14px;
+            border-radius: var(--radius-pill);
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #fff;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        /* ========== CONTAINER ========== */
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 22px 16px 72px;
+        }
+
+        /* ========== TOC ========== */
+        .toc {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow);
+            padding: 18px 16px;
+            margin-bottom: 22px;
+        }
+
+        .toc__title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            margin-bottom: 12px;
+        }
+
+        .toc ol {
+            list-style: none;
+            counter-reset: toc;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 6px;
+        }
+
+        .toc li {
+            counter-increment: toc;
+        }
+
+        .toc a {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 9px 11px;
+            background: var(--surface-alt);
+            border: 1px solid transparent;
+            border-radius: 12px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            transition: all 0.18s var(--ease);
+        }
+
+        .toc a::before {
+            content: counter(toc);
+            display: grid;
+            place-items: center;
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            border-radius: 7px;
+            background: var(--surface);
+            border: 1px solid var(--gold-line);
+            font-size: 0.68rem;
+            font-weight: 800;
+            color: var(--gold-dark);
+        }
+
+        .toc a:hover,
+        .toc a:active {
+            background: var(--primary-bg);
+            border-color: var(--primary-light);
+            color: var(--primary);
+            transform: translateX(2px);
+        }
+
+        /* ========== SECTION ========== */
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-sm);
+            padding: 22px 18px;
+            margin-bottom: 16px;
+            scroll-margin-top: 16px;
+        }
+
+        section > h2 {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 800;
+            padding-bottom: 12px;
+            margin-bottom: 14px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section > h2 .icon {
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            flex-shrink: 0;
+            border-radius: 11px;
+            background: var(--cream-200);
+            border: 1px solid var(--gold-line);
+            font-size: 16px;
+            color: var(--gold-dark);
+        }
+
+        section h3 {
+            font-size: 0.98rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 20px 0 8px;
+        }
+
+        section p {
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+            font-size: 0.93rem;
+        }
+
+        section p:last-child {
+            margin-bottom: 0;
+        }
+
+        section ul,
+        section ol {
+            margin: 4px 0 14px 20px;
+            color: var(--text-secondary);
+            font-size: 0.93rem;
+        }
+
+        section ul {
+            list-style: none;
+        }
+
+        section ul li {
+            position: relative;
+            margin-bottom: 7px;
+            padding-left: 16px;
+        }
+
+        section ul li::before {
+            content: "";
+            position: absolute;
+            left: 2px;
+            top: 10px;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--gold);
+        }
+
+        section ol {
+            list-style: decimal;
+        }
+
+        section ol li {
+            margin-bottom: 7px;
+        }
+
+        section li strong,
+        section p strong {
+            color: var(--text);
+            font-weight: 700;
+        }
+
+        a {
+            color: var(--primary);
+        }
+
+        /* ========== HIGHLIGHT ========== */
+        .highlight {
+            background: var(--gold-bg);
+            border-left: 4px solid var(--gold);
+            border-radius: 10px;
+            padding: 13px 15px;
+            margin: 14px 0;
+            font-size: 0.9rem;
+            color: var(--text-tertiary);
+        }
+
+        .highlight.info {
+            background: var(--primary-bg);
+            border-left-color: var(--primary);
+        }
+
+        .highlight.warning {
+            background: #fffbeb;
+            border-left-color: var(--gold);
+            color: var(--gold-dark);
+        }
+
+        .highlight.danger {
+            background: var(--danger-bg);
+            border-left-color: var(--danger);
+            color: var(--danger-soft);
+        }
+
+        .highlight.success {
+            background: var(--success-bg);
+            border-left-color: var(--success);
+            color: var(--success);
+        }
+
+        /* ========== BẢNG ========== */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 12px 0 14px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+        }
+
+        table {
+            width: 100%;
+            min-width: 420px;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+        }
+
+        th,
+        td {
+            padding: 11px 13px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        th {
+            background: var(--cream-200);
+            color: var(--gold-dark);
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        td {
+            color: var(--text-secondary);
+        }
+
+        td strong {
+            color: var(--text);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* ========== LIÊN HỆ ========== */
+        .contact {
+            background: linear-gradient(135deg, #7f1d1d 0%, var(--primary) 52%, #e0531f 100%);
+            border: 1px solid rgba(252, 211, 77, 0.45);
+            border-radius: var(--radius-lg);
+            padding: 16px;
+            color: #fff;
+            box-shadow: var(--shadow);
+        }
+
+        .contact__row {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 7px 0;
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .contact__label {
+            flex-shrink: 0;
+            min-width: 78px;
+            color: var(--gold-light);
+            font-weight: 700;
+        }
+
+        .contact__row a {
+            color: #fff;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.76rem;
+        }
+
+        .footer__brand {
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 3px;
+        }
+
+        .footer__links {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .footer__links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .footer__links a:hover {
+            color: var(--primary);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 720px) {
+            .toc ol {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: calc(max(10px, env(safe-area-inset-top)) + 22px) 16px 28px;
+            }
+
+            .header h1 {
+                font-size: 1.42rem;
+            }
+
+            .container {
+                padding: 18px 13px 56px;
+            }
+
+            section {
+                padding: 19px 15px;
+                border-radius: var(--radius-lg);
+            }
+
+            section > h2 {
+                font-size: 1.05rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .container {
+                padding-left: 11px;
+                padding-right: 11px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="header">
+    <div class="header__mark" aria-hidden="true">祠</div>
+    <div class="header__eyebrow">Tộc Việt · Sơ đồ Gia phả</div>
+    <h1>Điều khoản &amp; Chính sách</h1>
+    <p class="header__desc">Ghi lại gia phả, lưu giữ nghi lễ dân tộc. Tài liệu này giải thích rõ chúng tôi thu thập gì, dùng để làm gì và bạn có quyền gì.</p>
+    <div class="header__badge">Cập nhật lần cuối: 06/12/2026</div>
+</header>
+
+<div class="container">
+
+    <!-- ========== MỤC LỤC ========== -->
+    <nav class="toc" aria-label="Mục lục">
+        <div class="toc__title">Mục lục</div>
+        <ol>
+            <li><a href="#gioi-thieu">Giới thiệu Tộc Việt</a></li>
+            <li><a href="#dieu-khoan">Điều khoản sử dụng</a></li>
+            <li><a href="#tai-khoan">Tài khoản &amp; đăng nhập</a></li>
+            <li><a href="#quyen">Quyền của người dùng</a></li>
+            <li><a href="#du-lieu">Dữ liệu thu thập</a></li>
+            <li><a href="#bao-mat">Bảo mật thông tin</a></li>
+            <li><a href="#noi-dung">Nội dung gia phả</a></li>
+            <li><a href="#nghi-le">Nghi lễ dân tộc</a></li>
+            <li><a href="#chu-the">Hành vi bị cấm</a></li>
+            <li><a href="#trach-nhiem">Giới hạn trách nhiệm</a></li>
+            <li><a href="#sua-doi">Sửa đổi điều khoản</a></li>
+            <li><a href="#lien-he">Liên hệ</a></li>
+        </ol>
+    </nav>
+
+    <!-- ========== 1. GIỚI THIỆU ========== -->
+    <section id="gioi-thieu">
+        <h2><span class="icon" aria-hidden="true">🌳</span>Giới thiệu Tộc Việt</h2>
+        <p><strong>Tộc Việt</strong> (tên trong ứng dụng: <em>Sơ đồ Gia phả</em>) là ứng dụng giúp người Việt lập và khám phá cây gia đình, đồng thời tra cứu nghi lễ và phong tục dân tộc. Ứng dụng gồm ba phần chính:</p>
+        <ul>
+            <li><strong>Sơ đồ Gia phả</strong> — tạo nhiều cây gia đình, thêm thành viên, ghi quan hệ cha mẹ – con và vợ chồng, đính kèm ảnh, ghi chú gốc và quê quán.</li>
+            <li><strong>Nghi lễ dân tộc</strong> — tra cứu nghi lễ theo nhóm (thờ cúng, cưới hỏi, tang ma…), xem văn khấn và dịp cúng.</li>
+            <li><strong>Tài khoản</strong> — quản lý hồ sơ cá nhân, ảnh đại diện và tên hiển thị.</li>
+        </ul>
+
+        <h3>1.1. Phạm vi áp dụng</h3>
+        <p>Tài liệu này áp dụng cho mọi người dùng truy cập và sử dụng ứng dụng Tộc Việt trên điện thoại (iOS, Android) và trên web. Khi đăng ký hoặc tiếp tục sử dụng ứng dụng, bạn đồng ý với các điều khoản dưới đây.</p>
+
+        <div class="highlight info">
+            <strong>Lưu ý quan trọng:</strong> Gia phả là dữ liệu cá nhân của các thành viên gia đình bạn — kể cả người đã mất. Bạn chịu trách nhiệm về việc có sự đồng ý của những người bạn ghi thông tin trước khi đưa vào ứng dụng.
+        </div>
+    </section>
+
+    <!-- ========== 2. ĐIỀU KHOẢN SỬ DỤNG ========== -->
+    <section id="dieu-khoan">
+        <h2><span class="icon" aria-hidden="true">📜</span>Điều khoản sử dụng</h2>
+
+        <h3>2.1. Điều kiện sử dụng</h3>
+        <ul>
+            <li>Đủ <strong>13 tuổi trở lên</strong> để sử dụng ứng dụng.</li>
+            <li>Không thuộc diện bị hạn chế truy cập theo pháp luật nơi bạn cư trú.</li>
+            <li>Không vi phạm bất kỳ điều khoản nào trong tài liệu này.</li>
+        </ul>
+
+        <h3>2.2. Giấy phép sử dụng</h3>
+        <p>Chúng tôi cấp cho bạn giấy phép <strong>có giới hạn, không độc quyền, có thể thu hồi</strong> để sử dụng ứng dụng cho mục đích cá nhân và lưu giữ gia phả của gia đình bạn. Bạn không được chuyển nhượng tài khoản, sao chép hay phân phối ứng dụng cho mục đích thương mại khi chưa có văn bản đồng ý từ chúng tôi.</p>
+
+        <h3>2.3. Tính năng chính và giới hạn kỹ thuật</h3>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tính năng</th>
+                        <th>Mô tả</th>
+                        <th>Giới hạn</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Cây gia đình</strong></td>
+                        <td>Tạo, đổi tên, mô tả và xóa cây gia đình</td>
+                        <td>Không giới hạn số cây</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Thành viên</strong></td>
+                        <td>Họ tên, giới tính, ngày sinh, ngày mất, trạng thái còn sống, quê quán, ghi chú</td>
+                        <td>Không giới hạn số thành viên mỗi cây</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Quan hệ cha/mẹ – con</strong></td>
+                        <td>Gắn cha hoặc mẹ cho một thành viên</td>
+                        <td>Tối đa <strong>1 cha + 1 mẹ</strong> cho mỗi thành viên; hệ thống chặn tạo vòng lặp</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Quan hệ vợ/chồng</strong></td>
+                        <td>Gắn hai người là vợ chồng (quan hệ hai chiều)</td>
+                        <td>Hai thành viên phải cùng một cây; không thể tự gắn với chính mình</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ảnh</strong></td>
+                        <td>Ảnh đại diện tài khoản và ảnh từng thành viên</td>
+                        <td>JPG, PNG, WEBP hoặc GIF — tối đa <strong>5 MB</strong> mỗi ảnh</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ghi chú &amp; quê quán</strong></td>
+                        <td>Ghi chú tự do về thành viên, quê quán</td>
+                        <td>Ghi chú tối đa <strong>5.000 ký tự</strong>; tên cây tối đa 200 ký tự</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Nghi lễ</strong></td>
+                        <td>Tra cứu nghi lễ theo nhóm, xem văn khấn và dịp cúng</td>
+                        <td>Nội dung nghi lễ do Tộc Việt biên soạn</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ========== 3. TÀI KHOẢN & ĐĂNG NHẬP ========== -->
+    <section id="tai-khoan">
+        <h2><span class="icon" aria-hidden="true">👤</span>Tài khoản &amp; đăng nhập</h2>
+
+        <h3>3.1. Cách đăng nhập</h3>
+        <p>Tộc Việt dùng đăng nhập bằng tài khoản Apple hoặc Google. Ứng dụng <strong>không dùng mật khẩu</strong> và <strong>không thu thập mật khẩu</strong> của bạn.</p>
+        <ul>
+            <li>Ứng dụng trên điện thoại mở hộp thoại đăng nhập của Apple hoặc Google; sau đó hệ thống xác thực chữ ký của nhà cung cấp rồi cấp phiên đăng nhập cho ứng dụng.</li>
+            <li>Phiên đăng nhập có hiệu lực <strong>7 ngày</strong> và được gia hạn tự động khi bạn tiếp tục sử dụng.</li>
+            <li>Tài khoản được liên kết theo định danh của nhà cung cấp. Nếu bạn đổi từ Apple sang Google nhưng dùng cùng email, hệ thống sẽ tự gộp vào tài khoản cũ thay vì tạo tài khoản trùng.</li>
+        </ul>
+
+        <h3>3.2. Quy tắc tài khoản</h3>
+        <ul>
+            <li>Mỗi người nên có <strong>một tài khoản</strong>. Tài khoản trùng lặp có thể bị gộp hoặc khóa.</li>
+            <li>Bạn chịu trách nhiệm bảo mật thiết bị đã đăng nhập và mọi hoạt động phát sinh trên tài khoản của mình.</li>
+            <li>Không chia sẻ, cho mượn hay chuyển nhượng tài khoản cho người khác.</li>
+            <li>Tài khoản không hoạt động có thể bị ẩn khỏi danh sách cây của bạn. Việc xóa vĩnh viễn thực hiện theo yêu cầu tại mục <a href="#quyen">Quyền của người dùng</a>.</li>
+        </ul>
+
+        <h3>3.3. Đăng xuất</h3>
+        <p>Bạn có thể đăng xuất ngay trong ứng dụng tại mục <strong>Tài khoản → Đăng xuất</strong>. Đăng xuất chỉ kết thúc phiên trên thiết bị đó, các cây gia đình và dữ liệu của bạn vẫn được giữ nguyên trên máy chủ.</p>
+
+        <div class="highlight warning">
+            <strong>Phiên trên thiết bị:</strong> Khóa phiên đăng nhập được lưu trong bộ nhớ cục bộ của thiết bị (localStorage). Vì vậy, bạn nên đăng xuất khi dùng thiết bị của người khác, và hãy cài đặt mật khẩu/điều khoản khóa màn hình cho thiết bị.
+        </div>
+    </section>
+
+    <!-- ========== 4. QUYỀN CỦA NGƯỜI DÙNG ========== -->
+    <section id="quyen">
+        <h2><span class="icon" aria-hidden="true">✨</span>Quyền của người dùng</h2>
+        <p>Bạn luôn là chủ sở hữu dữ liệu mình đã tạo. Bạn có quyền:</p>
+        <ul>
+            <li><strong>Truy cập dữ liệu:</strong> xem toàn bộ cây gia đình, thành viên, quan hệ và ảnh của mình trong ứng dụng.</li>
+            <li><strong>Chỉnh sửa:</strong> thay đổi tên hiển thị, email và ảnh đại diện tại mục <strong>Tài khoản → Thông tin cá nhân</strong>.</li>
+            <li><strong>Xóa dữ liệu:</strong> xóa bất kỳ cây gia đình, thành viên, quan hệ hoặc ảnh nào bất cứ lúc nào — thao tác xóa cây gia đình sẽ xóa toàn bộ thành viên và ảnh thuộc cây đó.</li>
+            <li><strong>Rút lại sự đồng ý:</strong> ngừng sử dụng ứng dụng và yêu cầu gỡ toàn bộ tài khoản.</li>
+            <li><strong>Khiếu nại:</strong> gửi phản hồi về dữ liệu, tính năng hoặc cách xử lý thông tin của bạn.</li>
+        </ul>
+
+        <h3>4.1. Yêu cầu xóa tài khoản</h3>
+        <p>Hiện ứng dụng chưa có nút tự xóa tài khoản. Để xóa vĩnh viễn tài khoản cùng toàn bộ dữ liệu, vui lòng liên hệ qua email <a href="mailto:phongdevinfo@gmail.com">phongdevinfo@gmail.com</a> với tiêu đề “Yêu cầu xóa tài khoản”. Chúng tôi xác minh danh tính qua email đã đăng ký rồi xóa trong vòng <strong>30 ngày</strong>.</p>
+
+        <div class="highlight warning">
+            <strong>Lưu ý:</strong> Khi tài khoản bị xóa, toàn bộ cây gia đình, thành viên, quan hệ và ảnh đã tải lên sẽ bị xóa vĩnh viễn và <strong>không thể khôi phục</strong>. Hãy ghi lại những thông tin quan trọng trước khi gửi yêu cầu.
+        </div>
+
+        <div class="highlight info">
+            <strong>Khả năng xuất dữ liệu:</strong> Tại thời điểm phiên bản 1.0.0, ứng dụng chưa cung cấp chức năng xuất dữ liệu tự động (tải file). Nếu bạn cần bản sao dạng văn bản hoặc dạng khác, vui lòng liên hệ email ở mục <a href="#lien-he">Liên hệ</a>.
+        </div>
+    </section>
+
+    <!-- ========== 5. DỮ LIỆU THU THẬP ========== -->
+    <section id="du-lieu">
+        <h2><span class="icon" aria-hidden="true">📊</span>Dữ liệu thu thập</h2>
+
+        <h3>5.1. Dữ liệu bạn cung cấp</h3>
+        <ul>
+            <li><strong>Thông tin tài khoản:</strong> email, tên hiển thị, ảnh đại diện, nhà cung cấp định danh và mã người dùng do Apple hoặc Google cấp.</li>
+            <li><strong>Dữ liệu gia phả:</strong> tên cây gia đình, mô tả; họ tên, giới tính, ngày sinh, ngày mất, trạng thái còn sống, quê quán và ghi chú của từng thành viên.</li>
+            <li><strong>Quan hệ gia đình:</strong> quan hệ cha/mẹ – con, vợ/chồng giữa các thành viên trong cùng một cây.</li>
+            <li><strong>Ảnh:</strong> ảnh đại diện tài khoản và ảnh thành viên, do bạn tải lên.</li>
+        </ul>
+
+        <h3>5.2. Dữ liệu thu thập tự động</h3>
+        <ul>
+            <li><strong>Nhật ký hoạt động:</strong> thời điểm và đường dẫn truy cập API, mã lỗi phát sinh — phục vụ việc vận hành, gỡ lỗi và hỗ trợ kỹ thuật.</li>
+            <li><strong>Dữ liệu kỹ thuật phiên:</strong> thông tin phiên đăng nhập và cấu hình thiết bị phục vụ việc xác thực.</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>Chúng tôi không thu thập:</strong> ảnh chụp màn hình, vị trí địa lý, danh bạ, tin nhắn, lịch sử duyệt web, hay dữ liệu quảng cáo hành vi. Ứng dụng không chạy quảng cáo và không theo dõi bạn qua bên thứ ba.
+        </div>
+
+        <h3>5.3. Mục đích sử dụng dữ liệu</h3>
+        <ol>
+            <li>Cung cấp và vận hành các tính năng của ứng dụng: đồng bộ gia phả giữa các thiết bị của bạn.</li>
+            <li>Xác thực danh tính, cấp phiên đăng nhập và bảo vệ tài khoản.</li>
+            <li>Lưu trữ, hiển thị và tải ảnh thành viên theo yêu cầu của bạn.</li>
+            <li>Tra cứu nghi lễ dân tộc và nội dung phong tục.</li>
+            <li>Phát hiện gian lận, lạm dụng và xử lý vi phạm.</li>
+            <li>Cải thiện độ ổn định và trải nghiệm của ứng dụng dựa trên dữ liệu sử dụng ẩn danh.</li>
+        </ol>
+
+        <h3>5.4. Chia sẻ dữ liệu</h3>
+        <p>Chúng tôi <strong>không bán dữ liệu của bạn</strong> cho bên thứ ba. Dữ liệu chỉ được chia sẻ trong các trường hợp sau:</p>
+        <ul>
+            <li><strong>Nhà cung cấp hạ tầng:</strong> nhà cung cấp lưu trữ cơ sở dữ liệu, lưu trữ tệp và hạ tầng đám mây, theo yêu cầu ràng buộc bảo mật và chỉ xử lý dữ liệu theo chỉ dẫn của chúng tôi.</li>
+            <li><strong>Nhà cung cấp định danh:</strong> Apple và Google xác thực danh tính của bạn khi đăng nhập. Chúng tôi không đọc được dữ liệu trong tài khoản Apple/Google của bạn ngoài những gì bạn đã cho phép.</li>
+            <li><strong>Cơ quan chức năng:</strong> khi có yêu cầu hợp pháp từ cơ quan nhà nước có thẩm quyền.</li>
+        </ul>
+
+        <div class="highlight success">
+            <strong>Cam kết:</strong> Dữ liệu gia phả của bạn — gồm ảnh và thông tin thành viên — được lưu trữ riêng biệt, không dùng để huấn luyện mô hình hay phục vụ quảng cáo nhắm mục tiêu.
+        </div>
+
+        <h3>5.5. Lưu trữ và truy cập dữ liệu</h3>
+        <ul>
+            <li>Dữ liệu được lưu trữ trên hạ tầng đám mây của nhà cung cấp hạ tầng đã ký kết điều khoản xử lý dữ liệu.</li>
+            <li>Ảnh được lưu trong kho lưu trữ đối tượng riêng biệt; <strong>mọi ảnh đều yêu cầu phiên đăng nhập hợp lệ</strong> để truy cập — không ai có thể xem bằng đường dẫn trực tiếp.</li>
+            <li>Khi bạn xóa ảnh, tệp ảnh tương ứng bị xóa khỏi kho lưu trữ ngay lập tức.</li>
+        </ul>
+    </section>
+
+    <!-- ========== 6. BẢO MẬT ========== -->
+    <section id="bao-mat">
+        <h2><span class="icon" aria-hidden="true">🔒</span>Bảo mật thông tin</h2>
+
+        <h3>6.1. Nguyên tắc bảo vệ</h3>
+        <ul>
+            <li><strong>Minh bạch:</strong> thông báo rõ dữ liệu thu thập và mục đích sử dụng.</li>
+            <li><strong>Tối thiểu hóa:</strong> chỉ thu thập dữ liệu cần thiết cho tính năng hoạt động.</li>
+            <li><strong>Kiểm soát truy cập:</strong> mỗi cây gia đình chỉ hiển thị với chủ sở hữu đã đăng nhập. Không có tính năng chia sẻ công khai hay tìm kiếm người dùng khác.</li>
+            <li><strong>Bảo mật theo chiều sâu:</strong> kiểm tra chữ ký token định danh, kiểm tra chủ sở hữu ở mọi lần đọc và ghi dữ liệu.</li>
+        </ul>
+
+        <h3>6.2. Biện pháp bảo vệ</h3>
+        <ul>
+            <li>Mọi kết nối được truyền qua <strong>HTTPS/TLS</strong>.</li>
+            <li>Phiên đăng nhập được cấp bằng <strong>JWT ký HS256</strong> và có thời hạn 7 ngày.</li>
+            <li>Ảnh tải lên được kiểm tra <strong>MIME type</strong> (JPG, PNG, WEBP, GIF) và giới hạn <strong>5 MB</strong> trước khi lưu.</li>
+            <li>Khóa đối tượng lưu trữ được sinh ngẫu nhiên, ngăn chặn truy cập trái phép qua đường dẫn.</li>
+            <li>Tên đường dẫn tệp được sinh tự động, tránh kỹ thuật duyệt đường dẫn (path traversal).</li>
+        </ul>
+
+        <h3>6.3. Đăng nhập và phiên làm việc</h3>
+        <p>Bạn đăng nhập qua hộp thoại chính thức của Apple hoặc Google — ứng dụng không bao giờ nhìn thấy mật khẩu. Chúng tôi chỉ nhận <em>identity token</em> đã ký, tự kiểm tra chữ ký theo khoá công khai của nhà cung cấp (JWKS), kiểm tra <code>iss</code> và <code>aud</code> trước khi cấp phiên cho ứng dụng. Với Google, email bắt buộc phải đã được xác minh.</p>
+
+        <h3>6.4. Hành vi bạn nên tuân thủ</h3>
+        <ul>
+            <li>Đăng xuất khi dùng thiết bị công cộng hoặc thiết bị của người khác.</li>
+            <li>Thông báo ngay cho chúng tôi nếu phát hiện truy cập trái phép vào tài khoản.</li>
+            <li>Không chia sẻ ảnh đại diện, mã phiên hoặc thông tin đăng nhập cho người khác.</li>
+        </ul>
+
+        <div class="highlight danger">
+            <strong>Lưu ý:</strong> Không có ứng dụng nào thu thập mật khẩu hay mã OTP. Nếu bạn nhận được tin nhắn yêu cầu mật khẩu hoặc mã xác thực mang tên Tộc Việt, hãy bỏ qua và báo lại — đó là hành vi giả mạo.
+        </div>
+    </section>
+
+    <!-- ========== 7. NỘI DUNG GIA PHẢ ========== -->
+    <section id="noi-dung">
+        <h2><span class="icon" aria-hidden="true">🖼️</span>Nội dung gia phả</h2>
+
+        <h3>7.1. Quyền sở hữu nội dung</h3>
+        <p>Bạn giữ toàn bộ quyền sở hữu đối với dữ liệu gia phả mà bạn tạo ra — họ tên, ngày sinh, ghi chú và ảnh bạn tải lên. Chúng tôi không tuyên bố quyền sở hữu bất kỳ dữ liệu nào trong cây gia đình của bạn.</p>
+
+        <h3>7.2. Quyền của chúng tôi</h3>
+        <p>Để vận hành dịch vụ, bạn cho phép chúng tôi lưu trữ, sao lưu và xử lý dữ liệu của bạn <strong>chỉ trong phạm vi cần thiết</strong> để cung cấp ứng dụng — tức là lưu trữ cây gia đình trên máy chủ, phục vụ ảnh khi bạn mở, và đồng bộ giữa các thiết bị.</p>
+
+        <h3>7.3. Quyền của người khác</h3>
+        <p>Ảnh và thông tin của người khác trong cây gia đình thuộc về chính những người đó. Nếu một người được nêu tên yêu cầu gỡ thông tin của họ, chúng tôi có thể hỗ trợ xóa hoặc ẩn thông tin đó khỏi cây gia đình của bạn.</p>
+
+        <h3>7.4. Phụ thuộc dữ liệu bên thứ ba</h3>
+        <p>Ảnh bạn tải lên là tài sản của bạn và bạn tự chịu trách nhiệm về việc có quyền sử dụng chúng. Nếu bạn đăng tải ảnh mà bạn không có quyền, bạn chịu trách nhiệm pháp lý đối với hậu quả phát sinh.</p>
+    </section>
+
+    <!-- ========== 8. NGHI LỄ DÂN TỘC ========== -->
+    <section id="nghi-le">
+        <h2><span class="icon" aria-hidden="true">❧</span>Nghi lễ dân tộc</h2>
+
+        <h3>8.1. Nội dung biên soạn</h3>
+        <p>Phần nghi lễ và phong tục trong ứng dụng do Tộc Việt biên soạn dựa trên tài liệu dân gian phổ biến. Văn khấn và hướng dẫn có tính chất <strong>tham khảo</strong>.</p>
+
+        <div class="highlight">
+            <strong>Trách nhiệm của gia đình:</strong> Nghi lễ cưỡng chế, lễ tụng, cúng bái thực tế thay đổi theo vùng miền, tộc và hoàn cảnh gia đình. Người dùng nên tra cứu thêm tại nguồn địa phương và với người lớn tuổi trong dòng họ trước khi thực hiện.
+        </div>
+
+        <h3>8.2. Chính sách nội dung nghi lễ</h3>
+        <ul>
+            <li>Nội dung nghi lễ là tài liệu tham khảo, <strong>không thay thế</strong> lời khuyên của người có kinh nghiệm hoặc cơ quan chuyên môn.</li>
+            <li>Chúng tôi nỗ lực trình bày trung thực, tôn trọng đa dạng phong tục của từng cộng đồng và không phân biệt vùng miền hay tộc ngạch.</li>
+            <li>Chúng tôi có quyền hiệu chỉnh, bổ sung hoặc gỡ nội dung nghi lễ nếu phát hiện sai sót hoặc không phù hợp.</li>
+        </ul>
+    </section>
+
+    <!-- ========== 9. HÀNH VI BỊ CẤM ========== -->
+    <section id="chu-the">
+        <h2><span class="icon" aria-hidden="true">⚠️</span>Hành vi bị cấm</h2>
+        <p>Người dùng Tộc Việt <strong>không được</strong> thực hiện các hành vi sau:</p>
+
+        <h3>9.1. Lạm dụng hệ thống</h3>
+        <ul>
+            <li>Đăng ký nhiều tài khoản nhằm vượt giới hạn hoặc lạm dụng tính năng miễn phí.</li>
+            <li>Dùng bot, script, công cụ tự động để can thiệp vào ứng dụng hoặc API.</li>
+            <li>Tấn công hệ thống, quét thư mục, tìm kiếm lỗ hổng hoặc truy cập dữ liệu của người dùng khác.</li>
+            <li>Vượt qua giới hạn 5 MB hoặc tải lên nội dung không phải hình ảnh hợp lệ.</li>
+        </ul>
+
+        <h3>9.2. Vi phạm quyền riêng tư</h3>
+        <ul>
+            <li>Truy cập, sao chép hoặc phát tán gia phả, ảnh của người dùng khác khi chưa được sự đồng ý.</li>
+            <li>Đăng tải thông tin cá nhân của người khác mà không có sự đồng ý của họ.</li>
+            <li>Tiếp tục sử dụng dữ liệu đã bị gỡ theo yêu cầu của chủ sở hữu hoặc cơ quan có thẩm quyền.</li>
+        </ul>
+
+        <h3>9.3. Nội dung vi phạm</h3>
+        <ul>
+            <li>Nội dung khiêu dâm, bạo lực, phân biệt đối xử, xúc phạm hoặc quấy rối.</li>
+            <li>Nội dung vi phạm quyền sở hữu trí tuệ hoặc đánh giá người khác vô căn cứ.</li>
+            <li>Thông tin sai lệch, bịa đặt về gia đình, thành viên hoặc nghi lễ dân tộc.</li>
+        </ul>
+
+        <div class="highlight danger">
+            <strong>Cảnh báo:</strong> Vi phạm nghiêm trọng có thể dẫn đến khóa tài khoản vĩnh viễn, xóa dữ liệu và chuyển hồ sơ cho cơ quan chức năng khi cần thiết.
+        </div>
+    </section>
+
+    <!-- ========== 10. GIỚI HẠN TRÁCH NHIỆM ========== -->
+    <section id="trach-nhiem">
+        <h2><span class="icon" aria-hidden="true">📋</span>Giới hạn trách nhiệm</h2>
+
+        <h3>10.1. Dịch vụ "nguyên trạng"</h3>
+        <p>Tộc Việt được cung cấp trên cơ sở <strong>"nguyên trạng" (as is)</strong> và <strong>"có sẵn" (as available)</strong>. Chúng tôi không đảm bảo ứng dụng sẽ luôn hoạt động liên tục, không lỗi, hoặc phù hợp với mọi nhu cầu cụ thể của bạn.</p>
+
+        <h3>10.2. Phạm vi trách nhiệm</h3>
+        <p>Trong phạm vi tối đa được pháp luật cho phép, chúng tôi không chịu trách nhiệm với thiệt hại gián tiếp, ngẫu nhiên hoặc đặc biệt phát sinh từ việc sử dụng ứng dụng, mất dữ liệu, mất lợi nhuận, hay hành vi của bên thứ ba.</p>
+
+        <h3>10.3. Miễn trừ đối với nội dung nghi lễ</h3>
+        <p>Chúng tôi không chịu trách nhiệm cho mọi hậu quả phát sinh từ việc bạn tự ý thực hiện nghi lễ dựa trên nội dung tham khảo trong ứng dụng. Trách nhiệm thuộc về người thực hiện và gia đình tổ chức.</p>
+
+        <h3>10.4. Bồi thường</h3>
+        <p>Bạn đồng ý bồi thường và giữ cho chúng tôi, nhân viên và đối tác không bị tổn hại trước mọi khiếu nại, tổn thất phát sinh từ việc bạn vi phạm các điều khoản này hoặc vi phạm pháp luật.</p>
+    </section>
+
+    <!-- ========== 11. SỬA ĐỔI ========== -->
+    <section id="sua-doi">
+        <h2><span class="icon" aria-hidden="true">📝</span>Sửa đổi điều khoản</h2>
+
+        <h3>11.1. Quyền sửa đổi</h3>
+        <p>Chúng tôi có quyền cập nhật các điều khoản này bất cứ lúc nào. Các thay đổi được áp dụng như sau:</p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Loại thay đổi</th>
+                        <th>Hiệu lực</th>
+                        <th>Cách thông báo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Cập nhật nhỏ</strong></td>
+                        <td>Ngay lập tức</td>
+                        <td>Cập nhật ngày trên đầu trang</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Thay đổi quan trọng</strong></td>
+                        <td>Sau <strong>30 ngày</strong></td>
+                        <td>Thông báo trong ứng dụng và qua email</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Thay đổi bắt buộc</strong></td>
+                        <td>Ngay lập tức</td>
+                        <td>Thông báo trong ứng dụng</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>11.2. Tiếp tục sử dụng</h3>
+        <p>Việc bạn tiếp tục sử dụng ứng dụng sau khi điều khoản có hiệu lực đồng nghĩa với việc bạn chấp nhận các thay đổi đó. Nếu không đồng ý, bạn có thể ngừng sử dụng ứng dụng và yêu cầu xóa tài khoản.</p>
+    </section>
+
+    <!-- ========== 12. LIÊN HỆ ========== -->
+    <section id="lien-he">
+        <h2><span class="icon" aria-hidden="true">📧</span>Liên hệ</h2>
+        <p>Chúng tôi luôn sẵn lòng lắng nghe câu hỏi, góp ý và khiếu nại của bạn về ứng dụng Tộc Việt.</p>
+
+        <div class="contact">
+            <div class="contact__row">
+                <span class="contact__label">Email:</span>
+                <a href="mailto:phongdevinfo@gmail.com">phongdevinfo@gmail.com</a>
+            </div>
+            <div class="contact__row">
+                <span class="contact__label">Ứng dụng:</span>
+                <span>Tộc Việt — Sơ đồ Gia phả (iOS &amp; Android)</span>
+            </div>
+            <div class="contact__row">
+                <span class="contact__label">Phiên bản tài liệu:</span>
+                <span>1.0.0</span>
+            </div>
+        </div>
+
+        <h3>12.1. Thời gian phản hồi</h3>
+        <ul>
+            <li><strong>Câu hỏi chung:</strong> trong vòng <strong>24 giờ</strong> làm việc.</li>
+            <li><strong>Yêu cầu xóa dữ liệu:</strong> xác minh trong <strong>3 ngày</strong> làm việc, xóa trong <strong>30 ngày</strong>.</li>
+            <li><strong>Khiếu nại về quyền riêng tư:</strong> ưu tiên xử lý trong <strong>7 ngày</strong> làm việc.</li>
+        </ul>
+
+        <h3>12.2. Quyền của bạn theo pháp luật</h3>
+        <p>Bạn có quyền khiếu nại về cách chúng tôi xử lý dữ liệu của mình trước cơ quan bảo vệ dữ liệu có thẩm quyền tại nơi bạn cư trú. Chúng tôi sẽ hợp tác và cung cấp thông tin cần thiết theo yêu cầu hợp pháp.</p>
+
+        <div class="highlight success">
+            Cảm ơn bạn đã đồng hành cùng <strong>Tộc Việt</strong> 🌳 — để mỗi gia phả được gìn giữ và truyền lại cho các thế hệ sau.
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer__brand">🌳 Tộc Việt</div>
+        <div>&copy; 2026 Tộc Việt. Sơ đồ Gia phả Việt Nam.</div>
+        <div style="margin-top:4px; opacity:0.75;">Tài liệu Điều khoản &amp; Chính sách — phiên bản 1.0.0</div>
+        <div class="footer__links">
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#du-lieu">Quyền riêng tư</a>
+            <a href="#lien-he">Liên hệ</a>
+        </div>
+    </footer>
+
+</div>
+
+<script>
+    // Cuộn mượt tới mục được chọn trong mục lục.
+    document.querySelectorAll('.toc a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+            var target = document.querySelector(this.getAttribute('href'));
+            if (!target) return;
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            history.replaceState(null, '', this.getAttribute('href'));
+        });
+    });
+</script>
+
+</body>
+</html>
