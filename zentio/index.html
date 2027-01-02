@@ -52,13 +52,13 @@
       background: rgba(255,255,255,0.04);
     }
     .logo {
-      font-size: 30px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 6px;
+      display: block;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 14px;
+      border-radius: 22px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
     }
-    .logo span { color: var(--gold); }
     .tagline {
       font-size: 13px;
       opacity: 0.82;
@@ -225,7 +225,7 @@
 
     @media (max-width: 600px) {
       header { padding: 40px 20px 36px; }
-      .logo { font-size: 24px; }
+      .logo { width: 80px; height: 80px; border-radius: 18px; }
       .container { padding: 28px 16px 60px; }
       .card { padding: 20px 16px; }
       nav a { padding: 13px 16px; font-size: 12px; }
@@ -235,7 +235,7 @@
 <body>
 
 <header>
-  <div class="logo">ZEN<span>TIO</span></div>
+  <img class="logo" src="logo.png" alt="Zentio" width="96" height="96" />
   <p class="tagline">Điều khoản sử dụng &amp; Chính sách bảo mật</p>
 </header>
 
